@@ -3,26 +3,40 @@
 ## 1️⃣ Week 1
 
 ### Taken
+* Proof of Concept
+* We <3 Web Blog
 
 ### Checkpoints
+* 2.4.1 op woensdag 05-06-2024
+* 2.4.2 op vrijdag 07-06-2024
 
 ### Other
+* Checkpoint We <3 Web?
 
 ## 2️⃣ Week 2
 
 ### Taken
+* Proof of Concept
+* We <3 Web Blog
 
 ### Checkpoints
+* 2.4.3 op vrijdag 14-06-2024
 
 ### Other
+* Checkpoint We <3 Web?
 
 ## 3️⃣ Week 3
 
 ### Taken
+* Proof of Concept
 
 ### Checkpoints
+* 2.1.1 op vrijdag 21-06-2024
+* 2.1.2 op vrijdag 21-06-2024
+* 2.1.3 op vrijdag 21-06-2024
 
 ### Other
+* Inleveren Portflow op op vrijdag 21-06-2024, na alle feedback.
 
 # 📅 03-06-2024 | In kaart brengen ontwikkeling
 

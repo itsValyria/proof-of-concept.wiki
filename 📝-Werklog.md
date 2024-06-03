@@ -46,8 +46,8 @@ Vandaag hebben we als workshop onze ontwikkeling in kaart gebracht, hierbij hebb
 
 ### Alle indicatoren
 
-**2.1.1** Ik heb hier goede feedback op, dus hoef niet per se iets nieuws.
-**2.1.2** Betere bewijslast mag, maar dat komt deze sprint.
+**2.1.1** Ik heb hier goede feedback op, dus hoef niet per se iets nieuws. <br>
+**2.1.2** Betere bewijslast mag, maar dat komt deze sprint. <br>
 **2.1.3** Betere bewijslast mag, maar dat komt deze sprint.
 
 **2.2.1** Goede bewijslast, niks meer aan doen. <br>

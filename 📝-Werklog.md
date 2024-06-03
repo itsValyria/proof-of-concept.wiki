@@ -70,11 +70,17 @@ Vandaag hebben we als workshop onze ontwikkeling in kaart gebracht, hierbij hebb
 
 We hebben vandaag met zijn alle de briefing voorbereid, en alle vragen bedacht die wij willen stellen. We hebben een [gedeelde google doc](https://docs.google.com/document/d/1A92La-tQCQ816x9RYQvH84mRu90qohHGD8jFd203jWA/edit#heading=h.csld6bc2uu47) en een Discord server gemaakt om met elkaar te communiceren.
 
-Om 14:00 waren we met zijn vieren bij Fabrique aangekomen, en hebben wij onze meeting gehad. [....]
+Om 14:00 waren we met zijn vieren bij Fabrique aangekomen, en hebben wij onze meeting gehad. Ze hebben ons een korte presentatie gegeven over Fabrique, wie zij zijn, en wat onze opdracht is. Ze waren ervan bewust dat de opdracht wellicht wat moeilijk is, maar dat maakt wel dat dit een leuke uitdaging is voor ons.
+
+20 juni presenteren wij ons project, en in de tussentijd hebben wij donderdag 6 juni en donderdag 13 juni een google meet waar we de voortgang kunnen bespreken.
 
 # 📅 03-06-2024 | Debriefing
 
-# 📅 XX-06-2024 | Ontwerpen
+Vandaag hebben wij de debriefing gemaakt en opgestuurd! 
+
+![image](https://github.com/itsValyria/proof-of-concept/assets/76444716/5c75ee44-37d5-41d5-8486-7241c654f8e9)
+
+# 📅 03-06-2024 | Breakdown schets
 
 # 📅 XX-06-2024 | Bouwen
 

@@ -50,20 +50,20 @@ Vandaag hebben we als workshop onze ontwikkeling in kaart gebracht, hierbij hebb
 **2.1.2** Betere bewijslast mag, maar dat komt deze sprint.
 **2.1.3** Betere bewijslast mag, maar dat komt deze sprint.
 
-**2.2.1** Goede bewijslast, niks meer aan doen.
-**2.2.2** Goede bewijslast, niks meer aan doen.
+**2.2.1** Goede bewijslast, niks meer aan doen. <br>
+**2.2.2** Goede bewijslast, niks meer aan doen. <br>
 **2.2.3** 🚨 Nog geen bewijslast, iets aan doen! 🚨
 
-**2.3.1** Redelijk goeie feedback, hoeft niet per se iets bij.
-**2.3.2** Goede bewijslast, niks meer aan doen.
-**2.3.3** Goede bewijslast, niks meer aan doen.
+**2.3.1** Redelijk goeie feedback, hoeft niet per se iets bij. <br>
+**2.3.2** Goede bewijslast, niks meer aan doen. <br>
+**2.3.3** Goede bewijslast, niks meer aan doen. 
 
-**2.4.1** Redelijk goeie feedback, hoeft niet per se iets bij.
-**2.4.2** Redelijk goeie feedback, hoeft niet per se iets bij.
+**2.4.1** Redelijk goeie feedback, hoeft niet per se iets bij. <br>
+**2.4.2** Redelijk goeie feedback, hoeft niet per se iets bij. <br>
 **2.4.3** Goede bewijslast, niks meer aan doen.
 
-**2.5.1** 🚨 Nog geen bewijslast, iets aan doen! 🚨
-**2.5.2** 🚨 Framework Blog inleveren, Koop? 🚨
+**2.5.1** 🚨 Nog geen bewijslast, iets aan doen! 🚨 <br>
+**2.5.2** 🚨 Framework Blog inleveren, Koop? 🚨 <br>
 **2.5.3** Goede bewijslast, niks meer aan doen.
 
 # 📅 03-06-2024 | Briefing

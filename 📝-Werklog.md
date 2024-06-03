@@ -32,27 +32,31 @@ Vandaag hebben we als workshop onze ontwikkeling in kaart gebracht, hierbij hebb
 
 ### Alle indicatoren
 
-**2.1.1** 
-**2.1.2**
-**2.1.3**
+**2.1.1** Ik heb hier goede feedback op, dus hoef niet per se iets nieuws.
+**2.1.2** Betere bewijslast mag, maar dat komt deze sprint.
+**2.1.3** Betere bewijslast mag, maar dat komt deze sprint.
 
-**2.2.1**
-**2.2.2**
-**2.2.3**
+**2.2.1** Goede bewijslast, niks meer aan doen.
+**2.2.2** Goede bewijslast, niks meer aan doen.
+**2.2.3** 🚨 Nog geen bewijslast, iets aan doen! 🚨
 
-**2.3.1**
-**2.3.2**
-**2.3.3**
+**2.3.1** Redelijk goeie feedback, hoeft niet per se iets bij.
+**2.3.2** Goede bewijslast, niks meer aan doen.
+**2.3.3** Goede bewijslast, niks meer aan doen.
 
-**2.4.1**
-**2.4.2**
-**2.4.3**
+**2.4.1** Redelijk goeie feedback, hoeft niet per se iets bij.
+**2.4.2** Redelijk goeie feedback, hoeft niet per se iets bij.
+**2.4.3** Goede bewijslast, niks meer aan doen.
 
-**2.5.1**
-**2.5.2**
-**2.5.3**
+**2.5.1** 🚨 Nog geen bewijslast, iets aan doen! 🚨
+**2.5.2** 🚨 Framework Blog inleveren, Koop? 🚨
+**2.5.3** Goede bewijslast, niks meer aan doen.
 
 # 📅 03-06-2024 | Briefing
+
+We hebben vandaag met zijn alle de briefing voorbereid, en alle vragen bedacht die wij willen stellen. We hebben een [gedeelde google doc](https://docs.google.com/document/d/1A92La-tQCQ816x9RYQvH84mRu90qohHGD8jFd203jWA/edit#heading=h.csld6bc2uu47) en een Discord server gemaakt om met elkaar te communiceren.
+
+Om 14:00 waren we met zijn vieren bij Fabrique aangekomen, en hebben wij onze meeting gehad. [....]
 
 # 📅 03-06-2024 | Debriefing
 

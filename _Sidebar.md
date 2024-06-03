@@ -1,4 +1,3 @@
-```
 # 🧭 Navigation
 ## 📦 Inhoud
  
@@ -17,4 +16,3 @@
  
 > [✨ Sprint Review](https://github.com/itsValyria/proof-of-concept/wiki/%E2%9C%A8-Sprint-Review)
 > [❓ Leervragen](https://github.com/itsValyria/proof-of-concept/wiki/%E2%9D%93-Leervragen)
-```

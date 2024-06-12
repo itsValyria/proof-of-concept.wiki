@@ -169,6 +169,18 @@ Van Joost hebben we de mock data gekregen en de foto's die hierbij horen, ik heb
 
 ![image](https://github.com/itsValyria/proof-of-concept/assets/76444716/266cadef-04ae-4bb6-95e8-fffc7f94671e)
 
+# 📅 11-06-2024 | Paginatie functie (server-side)
+
+Om toch iets met PE te doen voor deze opdracht heb ik een server-side paginatie functie ingebouwd, en er daarbij ook voor gezorgd dat als alle resultaten op zijn, hij opnieuw alle resultaten laat zien, in een oneindige loop dus. Door dit met paginatie te doen lukt dit nog enigszins. Ook heb ik hover states toegevoegd aan het pagination menu. Ook heb ik het image grid een vaste height gegeven, zodat het pagination menu niet  shift bij het inladen van de website.
+
+Ik wil graag nog iets doen met het inladen van de foto's, omdat dit nu vrij lang duurt. Ik ga hiervoor hulp vragen aan Krijn.
+
+<img width="334" alt="image" src="https://github.com/itsValyria/proof-of-concept/assets/76444716/ee32b287-ab61-4bc8-a523-1db78f1d4806">
+
+# 📅 12-06-2024 | Dummy Search Bar
+
+# 📅 XX-06-2024 | Server-side scripting enhancement
+
 # 📅 XX-06-2024 | Bouwen
 
 # 📅 XX-06-2024 | Integreren

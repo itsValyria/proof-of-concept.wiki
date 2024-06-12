@@ -177,6 +177,10 @@ Ik wil graag nog iets doen met het inladen van de foto's, omdat dit nu vrij lang
 
 <img width="334" alt="image" src="https://github.com/itsValyria/proof-of-concept/assets/76444716/ee32b287-ab61-4bc8-a523-1db78f1d4806">
 
+# 📅 12-06-2024 | Zero state schets
+
+# 📅 12-06-2024 | Zero state build
+
 # 📅 12-06-2024 | Dummy Search Bar
 
 # 📅 XX-06-2024 | Server-side scripting enhancement

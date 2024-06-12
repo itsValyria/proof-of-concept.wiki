@@ -177,11 +177,23 @@ Ik wil graag nog iets doen met het inladen van de foto's, omdat dit nu vrij lang
 
 <img width="334" alt="image" src="https://github.com/itsValyria/proof-of-concept/assets/76444716/ee32b287-ab61-4bc8-a523-1db78f1d4806">
 
-# 📅 12-06-2024 | Zero state schets
+# 📅 12-06-2024 | Zero/Error/Empty state schets
+
+Ik heb een Error/Empty state schets gemaakt. Eigenlijk is een empty state niet nodig, want het zou nooit moeten kunnen dat er geen resultaten zijn behalve door een technische fout. Daarom heb ik er in mijn design bewust voor gekozen om er eigenlijk alleen een 'error' van te maken met een try again knop. Hier heb ik dan zowel Engels als Arabisch in staan, zodat het overeenkomt met de rest van de website (de header.)
+
+![Untitled_Artwork](https://github.com/itsValyria/proof-of-concept/assets/76444716/2614b616-117a-4251-bc25-5b97b1e937aa)
 
 # 📅 12-06-2024 | Zero state build
 
+Ik heb de zero state gebouwd, het is er zo uit komen te zien:
+
+
+
 # 📅 12-06-2024 | Dummy Search Bar
+
+Ook heb ik een dummy search bar toegevoegd, deze hoeft niet te werken maar zat wel in het ontwerp. Voor duidelijkheid en cleanliness heb ik geprobeerd deze toe te voegen naast de paginatie, zodat je eigenlijk één duidelijke bar hebt. Op mobiel heb ik vanwege de kleine ruimte er wel voor gekozen het onder elkaar te doen. Dit is het eindresultaat:
+
+
 
 # 📅 XX-06-2024 | Server-side scripting enhancement
 

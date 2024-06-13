@@ -183,17 +183,17 @@ Ik heb een Error/Empty state schets gemaakt. Eigenlijk is een empty state niet n
 
 ![Untitled_Artwork](https://github.com/itsValyria/proof-of-concept/assets/76444716/2614b616-117a-4251-bc25-5b97b1e937aa)
 
-# 📅 12-06-2024 | Zero state build
-
-Ik heb de zero state gebouwd, het is er zo uit komen te zien:
-
-
-
 # 📅 12-06-2024 | Dummy Search Bar
 
 Ook heb ik een dummy search bar toegevoegd, deze hoeft niet te werken maar zat wel in het ontwerp. Voor duidelijkheid en cleanliness heb ik geprobeerd deze toe te voegen naast de paginatie, zodat je eigenlijk één duidelijke bar hebt. Op mobiel heb ik vanwege de kleine ruimte er wel voor gekozen het onder elkaar te doen. Dit is het eindresultaat:
 
+![image](https://github.com/itsValyria/proof-of-concept/assets/76444716/a9238fdb-b825-4b3f-a59a-ef4872562100)
 
+# 📅 13-06-2024 | Zero/Error/Empty state build
+
+Ik heb de zero/error state gebouwd, het is er zo uit komen te zien:
+
+![image](https://github.com/itsValyria/proof-of-concept/assets/76444716/fd2ac3f7-25ab-48f2-9aad-a10f9a34b3ce)
 
 # 📅 XX-06-2024 | Server-side scripting enhancement
 

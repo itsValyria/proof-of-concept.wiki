@@ -195,9 +195,21 @@ Ik heb de zero/error state gebouwd, het is er zo uit komen te zien:
 
 ![image](https://github.com/itsValyria/proof-of-concept/assets/76444716/fd2ac3f7-25ab-48f2-9aad-a10f9a34b3ce)
 
-# 📅 XX-06-2024 | Server-side scripting enhancement
+# 📅 14-06-2024 | Nieuwe branch nieuwe build: V2
 
-# 📅 XX-06-2024 | Bouwen
+Omdat ik niet tevreden was met het design wat ik tot nu toe had heb ik besloten een nieuwe branch aan te maken en voor het grootste deel opnieuw te beginnen. Dit bleek een hele goede keus, want mijn pagina lijkt nu veel meer op het aangeleverde design en de code is een stuk schoner. De volgende stap? Server-side knop met 'load more' en infinite scrolling enhancement met client-side JS. Ik wil ook nog graag het grid zo maken dat het 'infinite' lijkt door cut-out effects.
+
+Zo ziet het er nu uit:
+
+![PHOTO-2024-06-14-18-53-20](https://github.com/itsValyria/proof-of-concept/assets/76444716/320363de-6685-41e2-bb3a-4d18d8b6f4d0)
+
+# 📅 XX-06-2024 | Server-side load more
+
+# 📅 XX-06-2024 | Client-side infinite scroll
+
+# 📅 XX-06-2024 | Grid enhancements: ''infinite'' look
+
+# 📅 XX-06-2024 | Hover states
 
 # 📅 XX-06-2024 | Integreren
 

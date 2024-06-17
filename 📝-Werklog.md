@@ -203,9 +203,61 @@ Zo ziet het er nu uit:
 
 ![PHOTO-2024-06-14-18-53-20](https://github.com/itsValyria/proof-of-concept/assets/76444716/320363de-6685-41e2-bb3a-4d18d8b6f4d0)
 
-# 📅 XX-06-2024 | Server-side load more
+# 📅 16-06-2024 | Server-side load more
 
-# 📅 XX-06-2024 | Client-side infinite scroll
+Ik heb een 'load more' knop toegevoegd aan de pagina, zodat als JavaScript uitgeschakeld is in de browser, je alsnog meer content kunt laden. Ik heb geprobeerd het zo te maken dat je na de refresh gelijk weer naar beneden scrollt door middel van een id en een anchor, maar dit werkte niet. Verder werkt het wel :) De resultaten worden herhaalt.
+
+```ejs
+    <form class="load__more" method="GET" action="/">
+      <input type="hidden" name="repeat" value="<%= repeatCount + 1 %>">
+      <button id="loadmore" type="submit">Load More</button>
+    </form>
+```
+
+```js
+// Index route voor de hoofdpagina
+app.get("/", (request, response) => {
+  const repeatCount = parseInt(request.query.repeat, 10) || 1;
+
+  // Haal alle data op, herhaal deze met het opgegeven aantal
+  fetchAllData()
+    .then((data) => {
+      const repeatedData = [];
+      for (let i = 0; i < repeatCount; i++) {
+        repeatedData.push(...data);
+      }
+      response.render("index", { artObjects: repeatedData, repeatCount });
+    })
+    .catch((error) => {
+      console.error("Fout bij ophalen van data:", error);
+      response.status(500).send("Fout bij ophalen van data");
+    });
+});
+```
+
+# 📅 17-06-2024 | Client-side infinite scroll
+
+Als client-side scripting enhancement heb ik een functie gemaakt waarbij de repeatcount uitvoert als je aan de onderkant van de pagina bent. Op deze manier heb je dus een infinite scroll. Als je bijna onderaan de pagina bent (lees: 100px erboven) dan zorgt deze code ervoor dat de fetchData functie uitgevoerd wordt:
+
+```js
+ const observer = new IntersectionObserver(entries => {
+    if (entries[0].isIntersecting && !isLoading) {
+      page += 1;
+      fetchData(page);
+    }
+  }, {
+    root: null,
+    rootMargin: '0px 0px 100px 0px',
+    threshold: 0.1
+  });
+
+  observer.observe(sentinel);
+
+  fetchData(page)
+    .catch(error => {
+      console.error('Fout bij initiële data ophaling:', error);
+    });
+```
 
 # 📅 XX-06-2024 | Grid enhancements: ''infinite'' look
 

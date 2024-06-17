@@ -259,12 +259,18 @@ Als client-side scripting enhancement heb ik een functie gemaakt waarbij de repe
     });
 ```
 
+# 📅 19-06-2024 | Mergen branch V2 naar main
+
+Ik ben klaar met de grootste veranderingen aan V2, en daarom heb ik het door middel van een pull request gemerged naar main. Er waren wat merge conflicts, deze heb ik opgelost met de hand en daarna heb ik gemerged. Yay.
+
+![image](https://github.com/itsValyria/proof-of-concept/assets/76444716/95c99599-e0fc-4b14-980f-2b64d00e3112)
+
 # 📅 XX-06-2024 | Grid enhancements: ''infinite'' look
 
 # 📅 XX-06-2024 | Hover states
 
-# 📅 XX-06-2024 | Integreren
+# 📅 19-06-2024 | Integreren
 
-# 📅 XX-06-2024 | Testen
+# 📅 19-06-2024 | Testen
 
-# 📅 XX-06-2024 | Sprint Review
+# 📅 20-06-2024 | Sprint Review

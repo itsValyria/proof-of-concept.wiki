@@ -73,3 +73,11 @@ Tot slot heb ik vandaag de header gecode, ik wist namelijk nog mijn god niet hoe
 ### Resultaat
 
 ![image](https://github.com/itsValyria/proof-of-concept/assets/76444716/d5d9b0cb-8515-4501-bbb9-e5db2bffa949)
+
+# 📅 11-06-2024 | Paginatie functie (server-side)
+
+Om toch iets met PE te doen voor deze opdracht heb ik een server-side paginatie functie ingebouwd, en er daarbij ook voor gezorgd dat als alle resultaten op zijn, hij opnieuw alle resultaten laat zien, in een oneindige loop dus. Door dit met paginatie te doen lukt dit nog enigszins. Ook heb ik hover states toegevoegd aan het pagination menu. Ook heb ik het image grid een vaste height gegeven, zodat het pagination menu niet  shift bij het inladen van de website.
+
+Ik wil graag nog iets doen met het inladen van de foto's, omdat dit nu vrij lang duurt. Ik ga hiervoor hulp vragen aan Krijn.
+
+<img width="334" alt="image" src="https://github.com/itsValyria/proof-of-concept/assets/76444716/ee32b287-ab61-4bc8-a523-1db78f1d4806">

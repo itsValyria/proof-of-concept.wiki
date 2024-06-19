@@ -279,10 +279,17 @@ Ik heb de website een live link gegeven door middel van render.com. Bekijk het e
 
 ### Tab test
 
+Tabben op de website gaat goed, elk ding waar ik wil dat je op kunt tabben gebeurt ook, echter omdat ik gebruik maak van een masonry grid, gaat de tab op de fotos wel naar verticaal ipv horizontaal. Ik weet niet echt of dit wenselijk is, maar op dit moment kan ik het niet veranderen. Het werkt tenminste wel :P
+
 ### Screenreader test
 
-### SEO Friendly?
+Met een screenreader...
 
 ### HTML Validator
+
+Uit de HTML validator...
+
+<img width="1542" alt="Screenshot 2024-06-19 at 10 08 50" src="https://github.com/itsValyria/proof-of-concept/assets/76444716/72534e17-b837-43b1-a12f-6af9db462249">
+
 
 # 📅 20-06-2024 | Sprint Review

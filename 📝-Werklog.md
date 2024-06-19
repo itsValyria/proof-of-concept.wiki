@@ -265,10 +265,6 @@ Ik ben klaar met de grootste veranderingen aan V2, en daarom heb ik het door mid
 
 ![image](https://github.com/itsValyria/proof-of-concept/assets/76444716/95c99599-e0fc-4b14-980f-2b64d00e3112)
 
-# 📅 XX-06-2024 | Grid enhancements: ''infinite'' look
-
-# 📅 XX-06-2024 | Hover states
-
 # 📅 19-06-2024 | Integreren
 
 Ik heb de website een live link gegeven door middel van render.com. Bekijk het eindresultaat [hier](https://proof-of-concept-dmzk.onrender.com/)!
@@ -283,13 +279,14 @@ Tabben op de website gaat goed, elk ding waar ik wil dat je op kunt tabben gebeu
 
 ### Screenreader test
 
-Met een screenreader...
+Met een screenreader ging de test SUPER! Ik ben heel tevreden. Bij het hoveren over het art piece hoorde je de alt van de image, dus zolang dit de naam is kan iedereen horen welk art piece er staat. Ook bij het tabben hoor je de juiste alt.
 
 ### HTML Validator
 
-Uit de HTML validator...
+Uit de HTML validator kwam dat ik een aantal sections heb die geen header hebben, dit klopt, deze heb ik veranderd naar divs. De meeste docenten weten het al, maar sinds begin van dit jaar heb ik een angst voor divjes.... dus gebruik ik nogal veel sections. Oeps. I'm learning okay... :P 
 
 <img width="1542" alt="Screenshot 2024-06-19 at 10 08 50" src="https://github.com/itsValyria/proof-of-concept/assets/76444716/72534e17-b837-43b1-a12f-6af9db462249">
 
-
 # 📅 20-06-2024 | Sprint Review
+
+Donderdag zijn wij weer met zijn allen bij Fabrique geweest. ...

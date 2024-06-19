@@ -265,7 +265,7 @@ Ik ben klaar met de grootste veranderingen aan V2, en daarom heb ik het door mid
 
 ![image](https://github.com/itsValyria/proof-of-concept/assets/76444716/95c99599-e0fc-4b14-980f-2b64d00e3112)
 
-# 📅 19-06-2024 | Integreren
+# 📅 19-06-2024 | Live zetten website
 
 Ik heb de website een live link gegeven door middel van render.com. Bekijk het eindresultaat [hier](https://proof-of-concept-dmzk.onrender.com/)!
 

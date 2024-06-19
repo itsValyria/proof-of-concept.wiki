@@ -271,6 +271,18 @@ Ik ben klaar met de grootste veranderingen aan V2, en daarom heb ik het door mid
 
 # 📅 19-06-2024 | Integreren
 
-# 📅 19-06-2024 | Testen
+Ik heb de website een live link gegeven door middel van render.com. Bekijk het eindresultaat [hier](https://proof-of-concept-dmzk.onrender.com/)!
+
+<img width="1197" alt="image" src="https://github.com/itsValyria/proof-of-concept/assets/76444716/0b841c24-5aa5-4978-aed7-3e16b8d64f2e">
+
+# 📅 20-06-2024 | Testen
+
+### Tab test
+
+### Screenreader test
+
+### SEO Friendly?
+
+### HTML Validator
 
 # 📅 20-06-2024 | Sprint Review
